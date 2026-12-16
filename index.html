@@ -1,0 +1,297 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Anushka ka birthday</title>
+<meta name="claude:search" content="A cute animated birthday greeting page for Anushka, 17 December 2026, in Hinglish. Tap the cake to blow out the candles and get confetti, flip wish cards, and play a song from your own phone. Soft peacock-feather and flute theme. Also called birthday card or wish page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: one centered column, soft sky ground, floating balloons, tap-to-play cake, flip cards. Peacock + marigold theme. */
+:root{
+  --bg:#EAF0FB; --bg2:#FFF1CC; --fg:#0F1E4A; --muted:#4A5B8C;
+  --peacock:#1E3A8A; --peacock-deep:#14275E; --gold:#FFB627; --blush:#FF9BB0; --lilac:#B9A6FF;
+  --card:#FFFFFF; --line:#CBD7F0;
+  --display:'Baloo 2','Trebuchet MS',system-ui,sans-serif; --body:'Nunito',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A1230; --bg2:#111D4A; --fg:#EAF0FF; --muted:#A5B4E0; --peacock:#7C9CFF; --peacock-deep:#B7C8FF;
+  --gold:#FFC857; --blush:#FF9BB0; --lilac:#C9BBFF; --card:#142050; --line:#26357A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A1230; --bg2:#111D4A; --fg:#EAF0FF; --muted:#A5B4E0; --peacock:#7C9CFF; --peacock-deep:#B7C8FF;
+  --gold:#FFC857; --blush:#FF9BB0; --lilac:#C9BBFF; --card:#142050; --line:#26357A; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));overflow-x:hidden;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(circle at 15% 10%,var(--bg2),transparent 45%),radial-gradient(circle at 90% 60%,var(--bg2),transparent 40%),var(--bg)}
+main{max-width:520px;margin:0 auto;padding-block:28px 56px;display:flex;flex-direction:column;gap:34px;position:relative}
+h1,h2{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.05}
+.hero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:8px}
+.tag{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--peacock-deep);
+  background:var(--card);border:2px dashed var(--gold);padding:4px 14px;border-radius:99px}
+h1{font-size:clamp(2.6rem,13vw,4.4rem);font-weight:800;color:var(--peacock-deep)}
+h1 span{display:block;font-size:.42em;font-weight:700;color:var(--fg);letter-spacing:.02em}
+.date{font-family:var(--display);font-weight:700;font-size:1.15rem;color:var(--fg)}
+.date b{color:var(--peacock);}
+.count{display:flex;gap:10px;justify-content:center;margin-top:4px}
+.count div{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:6px 12px;min-width:64px;text-align:center}
+.count strong{display:block;font-family:var(--display);font-size:1.6rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.count small{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.today{font-family:var(--display);font-size:1.4rem;font-weight:800;color:var(--peacock)}
+.stage{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.cake{background:none;border:0;cursor:pointer;padding:6px;border-radius:24px;width:min(78vw,300px)}
+.cake:focus-visible,.btn:focus-visible,.flip:focus-visible{outline:3px solid var(--peacock);outline-offset:3px}
+.cake svg{width:100%;height:auto;display:block;overflow:visible}
+.flame{transform-origin:50% 100%;animation:flick 1.1s ease-in-out infinite alternate}
+.flame:nth-child(2){animation-delay:.25s}.flame:nth-child(3){animation-delay:.5s}
+.blown .flame{display:none}
+.smoke{opacity:0}.blown .smoke{animation:smoke 1.6s ease-out forwards}
+@keyframes flick{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.9,1.12) rotate(3deg)}}
+@keyframes smoke{0%{opacity:.8;transform:translateY(0)}100%{opacity:0;transform:translateY(-26px)}}
+.hint{font-family:var(--display);font-weight:600;color:var(--muted);font-size:1.05rem;min-height:1.7em}
+.bal{position:absolute;pointer-events:none;z-index:0}
+.bal i{display:block;width:34px;height:42px;border-radius:50% 50% 48% 48%;background:var(--c);position:relative;animation:bob 5s ease-in-out infinite alternate}
+.bal i::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:60px;background:var(--line)}
+@keyframes bob{from{transform:translateY(0) rotate(-4deg)}to{transform:translateY(-14px) rotate(4deg)}}
+.letter{background:linear-gradient(color-mix(in srgb,var(--card) 85%,transparent),color-mix(in srgb,var(--card) 85%,transparent)),url(p3blur.jpg) center/cover no-repeat,var(--card);border:2px solid var(--line);border-radius:28px;padding:26px 22px;position:relative}
+.letter h2{font-size:1.7rem;color:var(--peacock-deep);margin-bottom:10px}
+.letter p{margin:0 0 12px}
+.sign{font-family:var(--display);font-weight:700;color:var(--peacock);margin:0}
+.feather{position:absolute;right:-6px;top:-34px;width:64px;transform:rotate(18deg)}
+.wishes h2{font-size:1.6rem;text-align:center;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.flip{perspective:700px;background:none;border:0;padding:0;cursor:pointer;min-height:132px;font:inherit;color:inherit}
+.in{position:relative;width:100%;height:100%;min-height:132px;transition:transform .6s;transform-style:preserve-3d}
+.flip[aria-pressed="true"] .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;flex-direction:column;gap:4px}
+.front{background:var(--c);color:#0F1E4A;font-family:var(--display);font-weight:800;font-size:1.25rem}
+.front small{font-family:var(--body);font-weight:700;font-size:.72rem;opacity:.75}
+.back{background:var(--card);border:2px solid var(--c);transform:rotateY(180deg);font-size:.95rem;font-weight:600;line-height:1.4}
+.music{background:var(--card);border:2px dashed var(--peacock);border-radius:24px;padding:18px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.music p{margin:0;font-size:.92rem;color:var(--muted)}
+.btn{font-family:var(--display);font-weight:700;font-size:1.05rem;background:var(--peacock);color:#fff;border:0;border-radius:99px;padding:10px 22px;cursor:pointer}
+:root[data-theme="dark"] .btn{color:#0A1230}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0A1230}}
+.btn.alt{background:transparent;color:var(--peacock-deep);border:2px solid var(--peacock)}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.fileLabel{position:relative}
+.fileLabel input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:url(p1.jpg) center top/cover no-repeat;opacity:.3;pointer-events:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body::after{opacity:.2}}
+:root[data-theme="dark"] body::after{opacity:.2}
+.photos{display:flex;flex-direction:column;gap:22px;align-items:center}
+.photos h2{font-size:1.6rem;text-align:center}
+.pol{background:#fff;padding:10px 10px 14px;border-radius:10px;box-shadow:0 10px 28px rgba(11,95,102,.22);width:min(92%,440px);margin:0}
+.pol img{display:block;width:100%;height:auto;border-radius:4px}
+.pol:nth-of-type(odd){transform:rotate(-2deg)}
+.pol:nth-of-type(even){transform:rotate(2deg)}
+.pol figcaption{font-family:var(--display);font-weight:700;color:#16393D;text-align:center;padding-top:8px;font-size:1.05rem}
+.bgmBtn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:max(12px,env(safe-area-inset-right,0px));z-index:30;font-family:var(--display);font-weight:700;width:42px;height:42px;display:grid;place-items:center;background:var(--card);color:var(--peacock-deep);border:2px solid var(--line);border-radius:50%;padding:0;cursor:pointer}
+.bgmBtn:focus-visible{outline:3px solid var(--peacock);outline-offset:3px}
+.secret{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:2px dashed var(--gold);background:var(--card);color:var(--gold);cursor:pointer;padding:0;animation:pulse 2s ease-in-out infinite}
+.secret:focus-visible{outline:3px solid var(--peacock);outline-offset:3px}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.12);opacity:1}}
+.secretCard{background:var(--card);border:2px dashed var(--gold);border-radius:22px;padding:16px 18px;max-width:440px;font-family:var(--display);font-weight:600;font-size:1.1rem;line-height:1.45;color:var(--fg);animation:pop .4s ease-out}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+footer{text-align:center;font-family:var(--display);font-weight:600;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:360px){.grid{grid-template-columns:1fr}}
+</style>
+
+<canvas id="fx"></canvas>
+<main>
+  <div class="bal" style="left:-4px;top:30px;--c:var(--blush)"><i></i></div>
+  <div class="bal" style="right:0;top:90px;--c:var(--gold)"><i style="animation-delay:-2s"></i></div>
+  <div class="bal" style="left:6px;top:330px;--c:var(--lilac)"><i style="animation-delay:-1s"></i></div>
+
+  <section class="hero">
+    <span class="tag">Happy Birthday</span>
+    <h1><span>Cute si</span>Anushka</h1>
+    <div class="date"><b>17 December</b> 2026</div>
+    <div class="count" id="count" aria-live="polite"></div>
+  </section>
+
+  <section class="stage">
+    <button class="cake" id="cake" aria-label="Candles bujhane ke liye cake par tap kijiye">
+      <svg viewBox="0 0 300 260" role="img" aria-label="Cake with three candles">
+        <ellipse cx="150" cy="240" rx="130" ry="14" fill="var(--line)"/>
+        <rect x="30" y="150" width="240" height="88" rx="22" fill="var(--peacock)"/>
+        <rect x="55" y="104" width="190" height="56" rx="20" fill="var(--gold)"/>
+        <path d="M30 168c20 16 30-4 50 10s30-6 50 8 30-10 50 6 30-12 50 4 30-6 40 0v-30H30z" fill="#fff" opacity=".92"/>
+        <path d="M55 122c14 14 24-4 38 8s24-8 38 6 24-10 38 4 24-8 36 2v-18H55z" fill="#fff" opacity=".92"/>
+        <circle cx="70" cy="205" r="6" fill="var(--blush)"/><circle cx="125" cy="214" r="6" fill="var(--gold)"/>
+        <circle cx="180" cy="206" r="6" fill="var(--lilac)"/><circle cx="232" cy="214" r="6" fill="var(--blush)"/>
+        <g>
+          <rect x="100" y="66" width="12" height="42" rx="4" fill="var(--blush)"/>
+          <rect x="144" y="60" width="12" height="48" rx="4" fill="var(--lilac)"/>
+          <rect x="188" y="66" width="12" height="42" rx="4" fill="var(--blush)"/>
+          <g class="flame"><path d="M106 60c-9-10-3-20 0-26 3 6 9 16 0 26z" fill="#FF8A2B"/><path d="M106 58c-4-5-1-10 0-13 2 3 4 8 0 13z" fill="#FFE27A"/></g>
+          <g class="flame"><path d="M150 54c-9-10-3-20 0-26 3 6 9 16 0 26z" fill="#FF8A2B"/><path d="M150 52c-4-5-1-10 0-13 2 3 4 8 0 13z" fill="#FFE27A"/></g>
+          <g class="flame"><path d="M194 60c-9-10-3-20 0-26 3 6 9 16 0 26z" fill="#FF8A2B"/><path d="M194 58c-4-5-1-10 0-13 2 3 4 8 0 13z" fill="#FFE27A"/></g>
+          <g class="smoke" fill="none" stroke="var(--muted)" stroke-width="3" stroke-linecap="round">
+            <path d="M106 58c-6-8 6-12 0-20"/><path d="M150 52c-6-8 6-12 0-20"/><path d="M194 58c-6-8 6-12 0-20"/>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <div class="hint" id="hint">Cake par tap kijiye, candles bujhaiye</div>
+    <button class="secret" id="secret" type="button" aria-label="Ek chhota secret" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.1 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="currentColor"/></svg></button>
+    <div class="secretCard" id="secretCard" role="status" hidden>Aapka text toh hamesha yaad rahega, Insta wale screenshot mere paas hain. Novel bata do na, konsi thi 😂😂</div>
+  </section>
+
+  <section class="letter">
+    <svg class="feather" viewBox="0 0 64 120" aria-hidden="true">
+      <path d="M32 118C30 80 30 50 32 20" stroke="var(--peacock-deep)" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="32" cy="38" rx="26" ry="34" fill="var(--peacock)"/>
+      <ellipse cx="32" cy="38" rx="18" ry="25" fill="var(--gold)"/>
+      <ellipse cx="32" cy="38" rx="11" ry="16" fill="var(--peacock-deep)"/>
+      <ellipse cx="32" cy="36" rx="5" ry="8" fill="var(--lilac)"/>
+    </svg>
+    <h2>Happy Birthday, chhoti si nautanki! 🎀</h2>
+    <p>Aapki height chhoti si hai, par aapke kaarname bade-bade hain 😂</p>
+    <p>Kabhi kitaabon mein kho jaati hain,<br>Kabhi masti mein sabko hansa jaati hain,<br>Har cheez karne ka hunar rakhti hain,<br>Aur apni shararaton se mehfil saja jaati hain! ✨</p>
+    <p>Bas aise hi hamesha hansti rahiye,<br>Apne saare sapne poore kijiye,<br>Zindagi aapko har woh khushi de,<br>Jiske liye aapka dil dua karta hai!</p>
+    <p>Khuda kare aapki zindagi ka har din khoobsurat ho,<br>Aur aapki smile kabhi kam na ho! 🧿</p>
+    <p class="sign">Once again, Happiest Birthday!</p>
+    <p>Padhai mein topper, masti mein superstar aur nature se ekdum pyaari rahiye! 😂</p>
+  </section>
+
+  <section class="wishes">
+    <h2>Tap karke dekhiye</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="music" hidden>
+    <div class="row">
+      <button class="btn" id="play" type="button">Gaana chalaiye</button>
+    </div>
+    <p id="musicNote">Candles bujhate hi gaana apne aap chalega. Dobara sunne ke liye button dabaiye.</p>
+    <audio id="aud" src="song.mp3" preload="auto"></audio>
+  </section>
+
+  <audio id="bgm" src="bgm.mp3" preload="auto" loop></audio>
+  <button class="bgmBtn" id="bgmBtn" type="button" aria-label="Music band karo"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+  <footer>Aapki dost ki taraf se, aapke khaas din ke liye</footer>
+</main>
+
+<script>
+(function(){
+  /* countdown to 17 Dec 2026 00:00 IST */
+  var target=new Date('2026-12-17T00:00:00+05:30').getTime();
+  var box=document.getElementById('count');
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var d=target-Date.now();
+    if(d<=0){
+      var end=target+864e5;
+      box.innerHTML='<div class="today">Aaj hai aapka din!</div>';
+      if(Date.now()>end){box.innerHTML='<div class="today">Bahut bahut badhai!</div>'}
+      return;
+    }
+    var h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);
+    box.innerHTML='<div><strong>'+pad(h)+'</strong><small>ghante</small></div><div><strong>'+pad(m)+'</strong><small>minute</small></div><div><strong>'+pad(s)+'</strong><small>second</small></div>';
+  }
+  tick();setInterval(tick,1000);
+
+  /* flip cards */
+  var items=[
+    ['Smile','sada khush','Aapki smile sabse sundar cheez hai. Bas yunhi muskurati rahiye.','var(--blush)'],
+    ['Masti','khub karna','Aaj koi tension nahi. Sirf cake, photos aur masti.','var(--gold)'],
+    ['Sapne','poore ho','Jo bhi aap soch rahi hain, wo sab pura ho.','var(--lilac)'],
+    ['🎉<br>Party Treatment','cake aur treat','Humein toh bas cake aur treat se matlab hai! 🍰😜','#9DB8FF']
+  ];
+  var grid=document.getElementById('grid');
+  items.forEach(function(it){
+    var b=document.createElement('button');
+    b.className='flip';b.type='button';b.setAttribute('aria-pressed','false');
+    b.style.setProperty('--c',it[3]);
+    b.innerHTML='<div class="in"><div class="face front">'+it[0]+'<small>'+it[1]+'</small></div><div class="face back">'+it[2]+'</div></div>';
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')});
+    grid.appendChild(b);
+  });
+
+  /* confetti */
+  var cv=document.getElementById('fx'),cx=cv.getContext('2d'),parts=[],raf=0;
+  function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio}
+  size();addEventListener('resize',size);
+  var cols=['#FFB627','#FF9BB0','#0E8A8F','#B9A6FF','#7BD8C6','#FFFFFF'];
+  function burst(){
+    var w=cv.width,h=cv.height;
+    for(var i=0;i<140;i++){
+      var a=Math.random()*Math.PI*2,sp=(4+Math.random()*9)*devicePixelRatio;
+      parts.push({x:w/2,y:h*0.4,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-6*devicePixelRatio,r:(3+Math.random()*5)*devicePixelRatio,
+        c:cols[i%cols.length],rot:Math.random()*6,vr:(Math.random()-.5)*.4,life:140+Math.random()*60,sh:i%3});
+    }
+    if(!raf)loop();
+  }
+  function loop(){
+    cx.clearRect(0,0,cv.width,cv.height);
+    parts=parts.filter(function(p){return p.life>0});
+    parts.forEach(function(p){
+      p.vy+=0.28*devicePixelRatio;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;p.life--;
+      cx.save();cx.translate(p.x,p.y);cx.rotate(p.rot);cx.globalAlpha=Math.min(1,p.life/40);cx.fillStyle=p.c;
+      if(p.sh===0){cx.fillRect(-p.r,-p.r/2,p.r*2,p.r)}
+      else if(p.sh===1){cx.beginPath();cx.arc(0,0,p.r/1.4,0,7);cx.fill()}
+      else{cx.beginPath();for(var k=0;k<5;k++){var an=k*1.2566-1.57;cx.lineTo(Math.cos(an)*p.r,Math.sin(an)*p.r);an+=.628;cx.lineTo(Math.cos(an)*p.r/2.2,Math.sin(an)*p.r/2.2)}cx.closePath();cx.fill()}
+      cx.restore();
+    });
+    if(parts.length){raf=requestAnimationFrame(loop)}else{raf=0;cx.clearRect(0,0,cv.width,cv.height)}
+  }
+
+  /* background music: soft, starts on first tap, fades in and out */
+  var bgm=document.getElementById('bgm'),bgmBtn=document.getElementById('bgmBtn'),bgmOn=true,ducked=false,bgmStarted=false,bgmT=0;
+  function lvl(){return !bgmOn?0:(ducked?0.02:0.08)}
+  function ramp(){
+    clearInterval(bgmT);
+    if(bgmOn&&bgm.paused&&bgmStarted){bgm.play().catch(function(){})}
+    bgmT=setInterval(function(){
+      var t=lvl(),v=bgm.volume,n=v+(t-v)*0.08;
+      if(Math.abs(t-v)<0.004){n=t;clearInterval(bgmT);if(t===0)bgm.pause()}
+      bgm.volume=Math.max(0,Math.min(1,n));
+    },60);
+  }
+  function startBgm(){
+    if(bgmStarted||!bgmOn)return;
+    bgm.volume=0;
+    bgm.play().then(function(){bgmStarted=true;ramp()}).catch(function(){});
+  }
+  ['pointerdown','keydown','touchend'].forEach(function(ev){addEventListener(ev,startBgm,{passive:true})});
+  function duck(on){ducked=on;ramp()}
+  document.getElementById('aud').addEventListener('ended',function(){duck(false)});
+  bgmBtn.addEventListener('click',function(){
+    bgmOn=!bgmOn;
+    bgmBtn.setAttribute('aria-label',bgmOn?'Music band karo':'Music chalu karo');
+    bgmBtn.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>'+(bgmOn?'<path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/>':'<path d="M17 9l5 6M22 9l-5 6"/>')+'</svg>';
+    if(bgmOn&&!bgmStarted){startBgm()}else{ramp()}
+  });
+
+  /* secret star: appears after the candles are blown out */
+  var secBtn=document.getElementById('secret'),secCard=document.getElementById('secretCard'),secT=0;
+  function showSecret(on){
+    clearTimeout(secT);secCard.hidden=true;
+    if(on){secT=setTimeout(function(){secBtn.hidden=false},2500)}else{secBtn.hidden=true}
+  }
+  secBtn.addEventListener('click',function(){
+    secCard.hidden=!secCard.hidden;
+    if(!secCard.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches)burst();
+  });
+
+  /* cake */
+  var cake=document.getElementById('cake'),hint=document.getElementById('hint');
+  cake.addEventListener('click',function(){
+    var blown=cake.classList.toggle('blown');
+    if(blown){hint.textContent='Wish maang li? Happy Birthday Anushka!';duck(true);showSecret(true);aud.currentTime=0;aud.play().then(function(){play.textContent='Pause kijiye'}).catch(function(){});
+      if(!matchMedia('(prefers-reduced-motion: reduce)').matches)burst();}
+    else{hint.textContent='Phir se candles jala di. Tap karke bujhaiye';aud.pause();duck(false);showSecret(false);}
+  });
+
+  /* music: song comes from the viewer's own device */
+  var aud=document.getElementById('aud'),play=document.getElementById('play'),note=document.getElementById('musicNote'),loaded=true;
+  play.addEventListener('click',function(){
+    if(!loaded){note.textContent='Pehle "Song chuniye" se gaana select kijiye.';return}
+    if(aud.paused){aud.play().then(function(){play.textContent='Pause kijiye'}).catch(function(){note.textContent='Gaana chal nahi paya, dobara try kijiye.'})}
+    else{aud.pause();play.textContent='Gaana chalaiye'}
+  });
+})();
+</script>
+
+</body></html>
